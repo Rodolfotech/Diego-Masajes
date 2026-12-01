@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Masoterapia y terapias complementarias para el bienestar integral de cuerpo, mente y emociones.">
+  <title>Diego · Masajes y Terapias Complementarias</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#inicio" class="logo">Diego<span>.</span></a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="#inicio" class="nav-link">Inicio</a>
+        <a href="#sobre-mi" class="nav-link">Sobre mí</a>
+        <a href="#servicios" class="nav-link">Servicios</a>
+        <a href="#servicios" class="nav-cta">Reserva tu sesión</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <span class="blob blob-1"></span>
+        <span class="blob blob-2"></span>
+        <span class="blob blob-3"></span>
+      </div>
+
+      <div class="container hero-content">
+        <p class="eyebrow reveal">Masoterapia · Terapias complementarias</p>
+        <h1 class="hero-title reveal">
+          Bienestar integral para <span class="highlight">cuerpo, mente</span> y emociones
+        </h1>
+        <p class="hero-text reveal">
+          Cada sesión es una experiencia única, pensada para escuchar tu cuerpo
+          y darle el tiempo y la atención que merece.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#servicios" class="btn btn-primary">Ver servicios</a>
+          <a href="#sobre-mi" class="btn btn-ghost">Conóceme</a>
+        </div>
+      </div>
+
+      <a href="#sobre-mi" class="scroll-hint" aria-label="Desplazarse hacia abajo">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="section about">
+      <div class="container about-grid">
+        <div class="about-visual reveal">
+          <div class="stat-card">
+            <span class="stat-number" data-target="21">0</span>
+            <span class="stat-label">años como masoterapeuta</span>
+          </div>
+          <div class="stat-card stat-card-alt">
+            <span class="stat-number" data-target="14">0</span>
+            <span class="stat-label">años como terapeuta complementario</span>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="eyebrow reveal">Sobre mí</p>
+          <h2 class="section-title reveal">Un trabajo hecho con dedicación y calidad</h2>
+
+          <p class="reveal">
+            Soy una persona responsable, puntual y comprometida. Me gusta que cada sesión
+            sea una experiencia única para quien la recibe.
+          </p>
+          <p class="reveal">
+            Como masoterapeuta y terapeuta complementario busco el bienestar integral de las
+            personas: un equilibrio entre cuerpo, mente y emociones, que muchas veces no sabemos gestionar.
+          </p>
+          <p class="reveal">
+            A lo largo de mi trayectoria he desarrollado habilidades y conocimientos que me permiten
+            enfrentar nuevos desafíos, aportar soluciones y entregar un trabajo de calidad.
+          </p>
+          <p class="reveal">
+            Mi experiencia en terapias complementarias, como el reiki, me ha enseñado a tomarme el
+            tiempo necesario con cada persona. Me interesa comprender cómo puedo ayudar y en qué puedo
+            aportar en la vida de cada uno de mis usuarios.
+          </p>
+
+          <blockquote class="quote reveal">
+            “Creo que el bienestar comienza cuando aprendemos a escuchar nuestro cuerpo y le dedicamos
+            el tiempo y la atención que merece.”
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section services">
+      <div class="container">
+        <p class="eyebrow eyebrow-center reveal">Servicios</p>
+        <h2 class="section-title section-title-center reveal">Elige la sesión que necesitas</h2>
+
+        <div class="filters reveal" role="tablist" aria-label="Filtrar servicios">
+          <button class="filter-btn active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
+          <button class="filter-btn" data-filter="masajes" role="tab" aria-selected="false">Masajes</button>
+          <button class="filter-btn" data-filter="terapias" role="tab" aria-selected="false">Terapias complementarias</button>
+        </div>
+
+        <div class="services-grid" id="servicesGrid">
+          <!-- Terapias complementarias -->
+          <article class="service-card reveal" data-category="terapias">
+            <span class="service-icon" aria-hidden="true">✦</span>
+            <span class="service-tag">Terapia complementaria</span>
+            <h3>Reiki</h3>
+          </article>
+          <article class="service-card reveal" data-category="terapias">
+            <span class="service-icon" aria-hidden="true">✦</span>
+            <span class="service-tag">Terapia complementaria</span>
+            <h3>Tamenana</h3>
+          </article>
+          <article class="service-card reveal" data-category="terapias">
+            <span class="service-icon" aria-hidden="true">✦</span>
+            <span class="service-tag">Terapia complementaria</span>
+            <h3>Alineación de chakras</h3>
+          </article>
+          <article class="service-card reveal" data-category="terapias">
+            <span class="service-icon" aria-hidden="true">✦</span>
+            <span class="service-tag">Terapia complementaria</span>
+            <h3>Desbloqueo de chakras</h3>
+          </article>
+
+          <!-- Masajes -->
+          <article class="service-card reveal" data-category="masajes">
+            <span class="service-icon" aria-hidden="true">❍</span>
+            <span class="service-tag">Masaje</span>
+            <h3>Descontracturante</h3>
+          </article>
+          <article class="service-card reveal" data-category="masajes">
+            <span class="service-icon" aria-hidden="true">❍</span>
+            <span class="service-tag">Masaje</span>
+            <h3>Relajación</h3>
+          </article>
+          <article class="service-card reveal" data-category="masajes">
+            <span class="service-icon" aria-hidden="true">❍</span>
+            <span class="service-tag">Masaje</span>
+            <h3>Piedras calientes</h3>
+          </article>
+          <article class="service-card reveal" data-category="masajes">
+            <span class="service-icon" aria-hidden="true">❍</span>
+            <span class="service-tag">Masaje</span>
+            <h3>Masaje reductivo</h3>
+          </article>
+          <article class="service-card reveal" data-category="masajes">
+            <span class="service-icon" aria-hidden="true">❍</span>
+            <span class="service-tag">Masaje</span>
+            <h3>Masaje de drenaje linfático</h3>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CIERRE -->
+    <section class="section cta">
+      <div class="container cta-inner reveal">
+        <h2>Tu bienestar empieza escuchando tu cuerpo</h2>
+        <p>Tómate un momento para ti. Te espero para acompañarte en tu proceso.</p>
+        <a href="#servicios" class="btn btn-light">Ver servicios</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#inicio" class="logo">Diego<span>.</span></a>
+        <p>Masoterapia y terapias complementarias para el bienestar integral.</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Navegación del pie de página">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#servicios">Servicios</a>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Diego · Masajes. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
