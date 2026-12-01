@@ -6,6 +6,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const navbar = document.getElementById("navbar");
   const navToggle = document.getElementById("navToggle");
   const navMenu = document.getElementById("navMenu");
+  const navBackdrop = document.getElementById("navBackdrop");
   const navLinks = document.querySelectorAll(".nav-link");
 
   /* ---------- Navbar: fondo al hacer scroll ---------- */
@@ -16,18 +17,27 @@ document.addEventListener("DOMContentLoaded", () => {
   onScroll();
 
   /* ---------- Menú móvil ---------- */
-  const closeMenu = () => {
-    navMenu.classList.remove("open");
-    navToggle.classList.remove("open");
-    navToggle.setAttribute("aria-expanded", "false");
-    navToggle.setAttribute("aria-label", "Abrir menú");
-  };
-
-  navToggle.addEventListener("click", () => {
-    const isOpen = navMenu.classList.toggle("open");
+  const setMenu = (isOpen) => {
+    navMenu.classList.toggle("open", isOpen);
     navToggle.classList.toggle("open", isOpen);
+    navBackdrop.classList.toggle("open", isOpen);
     navToggle.setAttribute("aria-expanded", String(isOpen));
     navToggle.setAttribute("aria-label", isOpen ? "Cerrar menú" : "Abrir menú");
+    document.body.style.overflow = isOpen ? "hidden" : "";
+  };
+
+  const closeMenu = () => setMenu(false);
+
+  navToggle.addEventListener("click", () => {
+    setMenu(!navMenu.classList.contains("open"));
+  });
+
+  // Cierra tocando el fondo oscuro
+  navBackdrop.addEventListener("click", closeMenu);
+
+  // Si se agranda la pantalla con el menú abierto, lo cierra
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 760) closeMenu();
   });
 
   // Cierra el menú al elegir una opción
